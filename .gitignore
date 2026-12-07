@@ -47,3 +47,7 @@ GoogleService-Info.plist
 *~
 build_output.log
 .cursorrules
+
+.agents/
+.claude/
+skills-lock.json
